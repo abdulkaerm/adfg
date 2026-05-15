@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 2%;
+    --foreground: 0 0% 99%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 99%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 99%;
+    --primary: 22 80% 51%;
+    --primary-foreground: 0 0% 99%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 0 0% 99%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 53%;
+    --accent: 43 87% 55%;
+    --accent-foreground: 0 0% 2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 15%;
+    --input: 0 0% 15%;
+    --ring: 22 80% 51%;
+    --radius: 0px;
+    --sidebar-background: 0 0% 4%;
+    --sidebar-foreground: 0 0% 99%;
+    --sidebar-primary: 22 80% 51%;
+    --sidebar-primary-foreground: 0 0% 99%;
+    --sidebar-accent: 0 0% 7%;
+    --sidebar-accent-foreground: 0 0% 99%;
+    --sidebar-border: 0 0% 15%;
+    --sidebar-ring: 22 80% 51%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-void text-text-primary;
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Archivo', sans-serif;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  .display-massive {
+    font-family: 'Archivo', sans-serif;
+    font-size: clamp(3rem, 15vw, 15rem);
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -0.04em;
+    text-transform: uppercase;
+  }
+  .display-large {
+    font-family: 'Archivo', sans-serif;
+    font-size: clamp(2.5rem, 6vw, 6rem);
+    font-weight: 800;
+    line-height: 1.0;
+    letter-spacing: -0.02em;
+    text-transform: uppercase;
+  }
+  .heading-1 {
+    font-family: 'Inter', sans-serif;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .body-large {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  .caption {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.4;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  .glass-backdrop {
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    background: rgba(5, 5, 5, 0.7);
+  }
+  .gradient-radial-dark {
+    background: radial-gradient(ellipse at center, rgba(5,5,5,0.8) 0%, rgba(5,5,5,0) 70%);
+  }
+  .border-industrial {
+    border: 1px solid #222;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #050505;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8601D;
+  border-radius: 0;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F1B434;
+}
+
+/* Selection styling */
+::selection {
+  background: rgba(232, 96, 29, 0.3);
+  color: #FDFDFD;
+}
